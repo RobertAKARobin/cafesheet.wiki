@@ -48,3 +48,63 @@ describe('A cell', ()=>{
 })
 
 ```
+
+```
+
+class CSNode{
+	get parent(){
+		return new CSNode()
+	}
+	get children(){
+		return new CSSiblings()
+	}
+	get ancestors(){
+		return new CSTree()
+	}
+	get descendants(){
+		return new CSTree()
+	}
+
+	get index(){
+		return new Number
+	}
+	get next(){
+		return new CSNode()
+	}
+	get previous(){
+		return new CSNode()
+	}
+
+	get allNext(){
+		return new CSSiblings()
+	}
+	get allPrevious(){
+		return new CSSiblings()
+	}
+	get siblings(){
+		return new CSSiblings()
+	}
+
+	createChild(index = 0){
+		return new CSNode()
+	}
+	moveTo(index){
+		return this
+	}
+}
+class CSSiblings extends Array{
+	get first(){
+		return new CSNode()
+	}
+	get last(){
+		return new CSNode()
+	}
+	
+	create(index = 0){
+		return new CSNode()
+	}
+}
+class CSTree{
+
+}
+```
